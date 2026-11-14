@@ -37,27 +37,27 @@ Message: ${formData.message}`;
     <div style={{ background: '#F8FAFC', paddingBottom: '5rem' }}>
       
       {/* Banner */}
-      <section style={{ background: 'linear-gradient(135deg, #06B6D4 0%, #0F172A 100%)', color: '#FFFFFF', padding: '4rem 0' }}>
+      <section style={{ background: 'linear-gradient(135deg, #06B6D4 0%, #0F172A 100%)', color: '#FFFFFF', padding: 'clamp(2.5rem, 5vw, 4rem) 0' }}>
         <div className="container" style={{ textAlign: 'center' }}>
           <span className="badge-tag badge-aqua" style={{ marginBottom: '0.75rem' }}>
             <Phone size={13} />
             Direct Manufacturer Contact
           </span>
-          <h1 style={{ fontSize: '2.5rem', fontFamily: 'Outfit', color: '#FFFFFF', marginBottom: '0.75rem' }}>
+          <h1 style={{ fontSize: 'clamp(1.85rem, 5vw, 2.5rem)', fontFamily: 'Outfit', color: '#FFFFFF', marginBottom: '0.65rem' }}>
             Contact Sri Raghavendra Products
           </h1>
-          <p style={{ fontSize: '1.05rem', color: '#ECFEFF', maxWidth: '640px', margin: '0 auto' }}>
+          <p style={{ fontSize: 'clamp(0.9rem, 2.5vw, 1.05rem)', color: '#ECFEFF', maxWidth: '640px', margin: '0 auto' }}>
             Have questions about our household cleaning products or bulk supply in Puducherry? Get in touch with us today.
           </p>
         </div>
       </section>
 
       {/* Main Grid: Contact Cards + Form */}
-      <div className="container" style={{ marginTop: '4rem' }}>
+      <div className="container" style={{ marginTop: '2.5rem' }}>
         <div style={{
           display: 'grid',
-          gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))',
-          gap: '3rem'
+          gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
+          gap: 'clamp(1.5rem, 4vw, 3rem)'
         }}>
           
           {/* Left Column: Direct Info Cards */}

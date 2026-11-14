@@ -104,7 +104,11 @@ export default function App() {
 
       {/* Floating Widgets */}
       <FloatingWhatsApp selectedProduct={detailProduct || enquiryModalState.product} />
-      <MobileBottomBar onOpenGeneralEnquiry={() => handleOpenEnquire()} />
+      <MobileBottomBar 
+        activePage={activePage} 
+        setActivePage={setActivePage} 
+        onOpenGeneralEnquiry={() => handleOpenEnquire()} 
+      />
 
       {/* Modals */}
       {detailProduct && (

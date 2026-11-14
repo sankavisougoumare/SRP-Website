@@ -110,8 +110,8 @@ Message: ${formData.message || 'Please send wholesale catalog.'}`;
         {/* Main Grid: Benefits + Form */}
         <div style={{
           display: 'grid',
-          gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))',
-          gap: '3rem',
+          gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
+          gap: 'clamp(1.5rem, 4vw, 3rem)',
           alignItems: 'start'
         }}>
           
