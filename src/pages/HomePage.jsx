@@ -18,7 +18,6 @@ import {
 } from 'lucide-react';
 import { PRODUCT_CATEGORIES, COMPANY_INFO } from '../data/products';
 import InteractiveProductFinder from '../components/InteractiveProductFinder';
-import TestimonialCarousel from '../components/TestimonialCarousel';
 import NewsProductTicker from '../components/NewsProductTicker';
 
 // Icon Map for Category Buttons
@@ -348,7 +347,7 @@ export default function HomePage({ setActivePage, onViewDetails, onEnquire, onOp
       </section>
 
       {/* 6. CUSTOMER REVIEWS */}
-      <TestimonialCarousel />
+      
 
       {/* 7. CONTACT CTA SECTION */}
       <section className="section-padding" style={{ background: '#FFFFFF' }}>
